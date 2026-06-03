@@ -4,14 +4,20 @@ project:
 
 website:
   title: "megancoden.github.io"
+  # site-url: TODO
+  repo-url: https://github.com/megancoden/megancoden.github.io
   navbar:
     left:
       - href: index.qmd
         text: About
+      - href: tutoring/index.qmd
+        text: Tutoring
       - href: cv/index.qmd
         text: CV
       - href: resume/index.qmd
         text: Resume
+      - href: resume/megan-coden-resume.pdf
+        text: PDF
 
 format:
   html:
