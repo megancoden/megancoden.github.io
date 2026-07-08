@@ -66,6 +66,9 @@ listing:
 ```{ojs}
 //| echo: false
 data = await FileAttachment('awards.json').json();
+Inputs = await import("https://esm.sh/@observablehq/inputs");
+
+void Inputs;
 ```
 
 <!-- TODO: remove checkboxes -->

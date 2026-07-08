@@ -1,6 +1,7 @@
 {
   "index.qmd": {
-    "index.html": "f937645b"
+    "index.html": "f937645b",
+    "index.typ": "08392a2f"
   },
   "about.qmd": {
     "about.html": "1f018cb7"
@@ -9,10 +10,12 @@
     "cv.html": "f812f75b"
   },
   "cv/index.qmd": {
-    "index.html": "3aff6678"
+    "index.html": "3aff6678",
+    "index.typ": "0d5597a5"
   },
   "resume/index.qmd": {
-    "index.html": "45898342"
+    "index.html": "45898342",
+    "index.typ": "5227dcea"
   },
   "my-website/lib/python3.13/site-packages/soupsieve-2.7.dist-info/licenses/LICENSE.md": {
     "LICENSE.html": "e0405218"
@@ -31,5 +34,8 @@
   },
   "my-website/lib/python3.13/site-packages/httpx-0.28.1.dist-info/licenses/LICENSE.md": {
     "LICENSE.html": "d8d711fe"
+  },
+  "tutoring/index.qmd": {
+    "index.html": "60c9350c"
   }
 }

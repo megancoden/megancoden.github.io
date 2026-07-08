@@ -1,0 +1,66 @@
+<!-- List my tutoring services in act/sat, math through calc 2, chemistry through orgo, biology -->
+---
+title: "Megan Coden" 
+description: |
+  _Software engineer and computational biologist with experience in bioinformatics, clinical data analysis, and large-scale molecular data processing. Skilled in statistical modeling, machine learning, and developing workflows. Passionate about leveraging technology to generate insights in oncology and precision medicine._
+date-format: 'MMM YYYY'
+execute:
+  echo: false
+  output: false
+  freeze: auto
+title-block-banner: true
+toc: true
+toc-location: left
+page-layout: full
+---
+
+# Tutoring Services
+
+
+I received a perfect 36 on my ACT, meaning I am the perfect tutor for you! I have many tips for standardized test preparation, and I can help you build the skills and confidence you need to succeed.
+
+I also received all A's both in high school and college, so I am prepared to help you excel in any subject.
+
+I offer personalized tutoring in the following subjects:
+
+- ACT / SAT test preparation  
+- Mathematics (through Calculus II)  
+- Chemistry (through Organic Chemistry)  
+- Biology  
+- Computer Science (Python, Java, C++, etc.)
+
+## Experience
+
+I have experience tutoring students across middle school through college levels. My background includes:
+
+- 1:1 tutoring sessions  
+- University of Michigan Study Group Leader for Calculus II
+- Teaching assistant for a Computer Science course at the University of Michigan
+
+I focus on building confidence, clarity, and long-term understanding. Each session is tailored to your goals, pace, and learning style.
+
+## Format
+
+- In-person tutoring available in the Boston area  
+- Online sessions via Zoom or similar platforms  
+
+## Rates
+
+My rates are subject-dependent and may vary based on the level of tutoring required. Please contact me for specific pricing information. 
+<!-- As a general guideline:
+
+- **$100/hour** — ACT / SAT test preparation  
+- **$80/hour** — College level subject tutoring
+- **$60/hour** — High school level subject tutoring
+- **$40/hour** — Middle school level subject tutoring
+
+I also offer discounts for multiple sessions booked in advance and for referrals. -->
+
+## Contact
+
+If you're interested in scheduling a session or have questions:
+
+- Email: mlcoden@umich.edu  
+- Phone: 248-662-6321  
+
+I look forward to helping you achieve your academic goals.

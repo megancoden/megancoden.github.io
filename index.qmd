@@ -9,11 +9,11 @@ about:
   image-width: 15em
   links:
     - icon: github
-      href: https://github.com/megancoden
+      href: https://www.github.com/megancoden
     - icon: envelope
       href: mailto:mlcoden@umich.edu
     - icon: linkedin
-      href: https://linkedin.com/in/megancoden
+      href: https://www.linkedin.com/in/megancoden
 execute:
   echo: false
 engine: jupyter
@@ -21,9 +21,9 @@ engine: jupyter
 
 :::{#about}
 
-Hi, I’m Megan! I am a Software Engineer in the security division at Optum. I graduated from the University of Michigan in 2023, where I studied both Computer Science and Molecular, Cellular, and Developmental Biology. I was also a research assistant in Pat Schloss’ lab, where I used machine learning to predict the severity of _Clostridioides difficile_ infections.
+Hi, I’m Megan! I am a Software Engineer at MathWorks. I graduated from the University of Michigan in 2023, where I studied both Computer Science and Molecular, Cellular, and Developmental Biology. I was also a research assistant in Pat Schloss’ lab, where I used machine learning to predict the severity of _Clostridioides difficile_ infections.
 
-Outside of work, I am on an adult gymnastics team called "Jurassic Gymnastics." I also enjoy playing volleyball, swimming, reading, and going on walks.
+Outside of work, I am on an adult gymnastics team called Jurassic Gymnastics. I also enjoy playing volleyball, swimming, reading, and going on walks.
 
 
 :::

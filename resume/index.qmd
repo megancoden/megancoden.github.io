@@ -12,14 +12,14 @@ toc: true
 toc-location: left
 page-layout: full
 ---
+
+[View a PDF version of my Resume](https://megancoden.github.io/resume/megan-coden-resume.pdf)
+
 # Education {.cvHeading}
 {{< include education.html >}}
 # Experience {.cvHeading}
 {{< include experience.html >}}
 # Skills {.cvHeading}
-{{< include skills.html >}}
-
-
-
+{{< include skills.html >}} 
 
 
