@@ -1,1 +1,2 @@
-Sitemap: https://sovacool.dev/sitemap.xml
+User-agent: *
+Allow: /
