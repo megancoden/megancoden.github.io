@@ -34,7 +34,7 @@ I offer personalized tutoring in the following subjects:
 I have experience tutoring students across middle school through college levels. My background includes:
 
 - 1:1 tutoring sessions  
-- Formal Study Group Leader for Calculus II
+- University of Michigan Study Group Leader for Calculus II
 - Teaching assistant for a Computer Science course at the University of Michigan
 
 I focus on building confidence, clarity, and long-term understanding. Each session is tailored to your goals, pace, and learning style.
@@ -46,14 +46,15 @@ I focus on building confidence, clarity, and long-term understanding. Each sessi
 
 ## Rates
 
-My rates are subject-dependent and may vary based on the level of tutoring required. Please contact me for specific pricing information. As a general guideline:
+My rates are subject-dependent and may vary based on the level of tutoring required. Please contact me for specific pricing information. 
+<!-- As a general guideline:
 
 - **$100/hour** — ACT / SAT test preparation  
 - **$80/hour** — College level subject tutoring
 - **$60/hour** — High school level subject tutoring
 - **$40/hour** — Middle school level subject tutoring
 
-I also offer discounts for multiple sessions booked in advance and for referrals.
+I also offer discounts for multiple sessions booked in advance and for referrals. -->
 
 ## Contact
 
